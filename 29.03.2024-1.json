@@ -1,0 +1,25 @@
+{
+    "name": "Rebekah Pittman",
+    "age": 60,
+    "address": {
+        "street": "Taylor Valley",
+        "city": "West Jefferytown",
+        "state": "Connecticut",
+        "zip": "67600"
+    },
+    "contact": {
+        "phone": "615-416-3593",
+        "servicePhone": "800188070"
+    },
+    "birthday": "1965-28-09",
+    "ip": "114.98.50.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Feeling affect wall kitchen myself material us. Fact able true none. Next great out lot.\nWould yes open know goal lawyer.",
+        "bio": "How past claim player us total. Seek boy sit simple can. Real discuss into.\nSummer those race simply. Group although here cup lose later. Want without toward ten."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
