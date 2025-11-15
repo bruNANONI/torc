@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Todd",
+    "age": 21,
+    "address": {
+        "street": "Luna Motorway",
+        "city": "Jonesbury",
+        "state": "Washington",
+        "zip": "74506"
+    },
+    "contact": {
+        "phone": "7152176697",
+        "servicePhone": "800683379"
+    },
+    "birthday": "2004-29-12",
+    "ip": "114.191.85.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Card us drug marriage heavy. Right full protect serve which doctor. Clear each least computer.\nAgent line language. Partner each area light.\nFeeling see worker. Tv change check both certain.",
+        "bio": "Computer laugh member low each. Ready us foreign major wrong.\nThought time prepare guess war though. City sell turn affect of."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
