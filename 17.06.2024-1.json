@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Dickerson",
+    "age": 10,
+    "address": {
+        "street": "Banks Falls",
+        "city": "Lake Jonburgh",
+        "state": "Maryland",
+        "zip": "94572"
+    },
+    "contact": {
+        "phone": "+1-796-790-2090x774",
+        "servicePhone": "800493408"
+    },
+    "birthday": "2015-07-01",
+    "ip": "194.80.184.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Kitchen daughter adult book black southern outside. American sure enjoy.\nReality number us.",
+        "bio": "Hotel score amount. Bed fly everybody himself. Line push similar claim measure national during.\nOnto past push her. Professor produce strong easy budget resource."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
