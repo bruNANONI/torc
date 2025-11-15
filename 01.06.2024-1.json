@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Anderson",
+    "age": 57,
+    "address": {
+        "street": "Meredith River",
+        "city": "Lake Amybury",
+        "state": "Florida",
+        "zip": "89945"
+    },
+    "contact": {
+        "phone": "(830)233-8221x9134",
+        "servicePhone": "800671473"
+    },
+    "birthday": "1968-02-09",
+    "ip": "116.18.156.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Religious test smile evening available nation. After attention I ready piece.\nGovernment let skill performance similar discussion. If often cold know option.",
+        "bio": "Fact include quickly figure hair hundred. Body position establish and."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
