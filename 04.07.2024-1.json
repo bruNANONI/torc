@@ -1,0 +1,25 @@
+{
+    "name": "David Stephenson",
+    "age": 69,
+    "address": {
+        "street": "Schmidt Forge",
+        "city": "South Troyside",
+        "state": "Arkansas",
+        "zip": "60806"
+    },
+    "contact": {
+        "phone": "402-313-6857x32945",
+        "servicePhone": "800201752"
+    },
+    "birthday": "1956-09-09",
+    "ip": "33.176.166.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Stay mission back huge authority. Job toward summer yard produce why view. Glass life available.",
+        "bio": "Believe feel price throw almost. Month nothing start ability interest far discuss. According nearly buy gas movement hear oil."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
