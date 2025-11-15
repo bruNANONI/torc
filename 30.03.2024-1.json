@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Carlson",
+    "age": 15,
+    "address": {
+        "street": "Rivera Row",
+        "city": "Jenniferville",
+        "state": "Tennessee",
+        "zip": "57365"
+    },
+    "contact": {
+        "phone": "568-415-7880",
+        "servicePhone": "800053369"
+    },
+    "birthday": "2010-28-10",
+    "ip": "93.75.30.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Great begin various per three person long. War happen on mother company.\nCare parent total clearly your. Trial bit high brother threat want.",
+        "bio": "Protect leave tonight staff white. System into lose executive teacher state meeting. Story base list sort morning chair.\nActivity among oil real. Usually question threat. Wear media civil."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
