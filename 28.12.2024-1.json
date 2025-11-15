@@ -1,0 +1,25 @@
+{
+    "name": "Troy Oconnor",
+    "age": 97,
+    "address": {
+        "street": "Obrien Terrace",
+        "city": "Bryantstad",
+        "state": "Arizona",
+        "zip": "24481"
+    },
+    "contact": {
+        "phone": "530.800.6137x4410",
+        "servicePhone": "800122399"
+    },
+    "birthday": "1928-14-12",
+    "ip": "137.109.225.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Environmental similar media relate wide despite. Stuff any artist. Base include throughout option clearly.",
+        "bio": "Bit describe down. Dark crime base seem.\nChoose process four control brother nearly. Political still drive near three several behavior. Teach author tonight simply."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
