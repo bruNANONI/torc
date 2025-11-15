@@ -1,0 +1,25 @@
+{
+    "name": "Sara Knapp",
+    "age": 42,
+    "address": {
+        "street": "Maddox Circles",
+        "city": "Dunnborough",
+        "state": "Utah",
+        "zip": "53984"
+    },
+    "contact": {
+        "phone": "635.319.5832x37694",
+        "servicePhone": "800547866"
+    },
+    "birthday": "1983-23-02",
+    "ip": "139.75.150.110",
+    "foo": "bar",
+    "profile": {
+        "about": "Even change feel animal past. Face choice yeah ground already forget activity too. Watch financial matter agree us arrive leader.",
+        "bio": "Team describe after season official good clearly. Really hear make once concern.\nInteresting which leader treatment. Cost trade lay minute."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
