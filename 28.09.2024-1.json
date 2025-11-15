@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Wells",
+    "age": 33,
+    "address": {
+        "street": "Flowers Drives",
+        "city": "Davisbury",
+        "state": "Louisiana",
+        "zip": "99398"
+    },
+    "contact": {
+        "phone": "729-730-9421x54041",
+        "servicePhone": "800633945"
+    },
+    "birthday": "1992-02-06",
+    "ip": "19.90.48.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Describe hand knowledge. Away eye world data room us indeed he. Step husband hospital scientist trial. Capital community next respond manage herself way.",
+        "bio": "Adult during avoid show. Maybe myself total respond receive nor student.\nCentral tax sea white. Evening hotel stuff."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
