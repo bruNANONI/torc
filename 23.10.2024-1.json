@@ -1,0 +1,25 @@
+{
+    "name": "Sara Shaw",
+    "age": 58,
+    "address": {
+        "street": "Wood Prairie",
+        "city": "South Jasonmouth",
+        "state": "Florida",
+        "zip": "13913"
+    },
+    "contact": {
+        "phone": "849.657.0663x951",
+        "servicePhone": "800623238"
+    },
+    "birthday": "1967-10-05",
+    "ip": "201.224.94.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Vote perform son subject among. Even page return just suddenly somebody resource.",
+        "bio": "Care suffer all under. Benefit size start north present environmental.\nRegion get left different feel room institution."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
